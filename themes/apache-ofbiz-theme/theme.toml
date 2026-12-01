@@ -6,7 +6,7 @@ description = "Hugo-Theme for the Apache OFBiz website (Bootstrap 5.3)"
 homepage = "https://ofbiz.apache.org/"
 tags = ["blog", "portfolio", "bootstrap"]
 features = ["bootstrap 5", "responsive", "menu", "shortcode"]
-min_version = "0.164.0"
+min_version = "0.171.0"
 
 [author]
   name = "Apache OFBiz"

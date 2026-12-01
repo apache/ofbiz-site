@@ -25,8 +25,8 @@ runs:
     - name: Install Hugo Extended
       shell: bash
       env:
-        HUGO_VERSION: "0.164.0"
-        HUGO_SHA256: "fea17b8c076f950bb2e9f9486667bdaa29422883888d509d63931c73e8a9b3a4"
+        HUGO_VERSION: "0.171.0"
+        HUGO_SHA256: "1529ee0f88812ade2f8b3dbea82f5947e39af2e95e1d68b2c184deb066180150"
       run: |
         set -euo pipefail
 

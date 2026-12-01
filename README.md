@@ -4,7 +4,7 @@ Hugo-based code of the official Apache OFBiz website (<https://ofbiz.apache.org/
 
 ## Requirements
 
-- **Hugo >= 0.164.0** (extended version). The site is a plain Hugo (https://gohugo.io) project
+- **Hugo >= 0.171.0** (extended version). The site is a plain Hugo (https://gohugo.io) project
   with a local directory theme — no Go modules, no npm, no special
   tooling.
 
