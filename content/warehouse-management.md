@@ -101,6 +101,10 @@ Guides: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageI
 
 <h2 id="WmsFaq">Questions and answers</h2>
 <div class="divider"><span></span></div>
+<h3>How much does a warehouse management system cost?</h3>
+<p>Apache OFBiz has no license fee. You pay only for the server it runs on, the setup work, and any support you choose to buy.</p>
+<h3>How do I set up a warehouse management system?</h3>
+<p>Start with three steps, each with a guide on the wiki. First, <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436219">set up your warehouses and locations</a>. Next, <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=373887291">receive stock</a> and <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436223">put it away</a>. Then <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436226">pick, pack and ship an order</a>.</p>
 <h3>Is Apache OFBiz free?</h3>
 <p>Yes. It is open source under the Apache License 2.0. You can use it, change it and run it at no cost.</p>
 <h3>Can it run several warehouses?</h3>
