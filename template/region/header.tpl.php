@@ -12,15 +12,24 @@
         <nav id="mainMenu" class="clearfix">
           <ul>
             <li><a href="<?= $base_url ?>index.html" class="firstLevel<?php if (basename($page_name) == 'index.tpl.php'):?> active<?php endif;?>">Home</a></li>
+            <li><a href="#" class="firstLevel<?php if (in_array(basename($page_name), ['order-management.tpl.php', 'inventory-management.tpl.php', 'warehouse-management.tpl.php', 'manufacturing.tpl.php', 'catalog-management.tpl.php', 'ecommerce.tpl.php', 'crm.tpl.php', 'accounting.tpl.php', 'human-resources.tpl.php'])):?> active<?php endif;?>">Modules</a>
+              <ul>
+                <li><a href="<?= $base_url ?>order-management.html" class="">Order Management</a></li>
+                <li><a href="<?= $base_url ?>inventory-management.html" class="">Inventory Management</a></li>
+                <li><a href="<?= $base_url ?>warehouse-management.html" class="">Warehouse Management</a></li>
+                <li><a href="<?= $base_url ?>manufacturing.html" class="">Manufacturing</a></li>
+                <li><a href="<?= $base_url ?>catalog-management.html" class="">Catalog Management</a></li>
+                <li><a href="<?= $base_url ?>ecommerce.html" class="">e-Commerce</a></li>
+                <li><a href="<?= $base_url ?>crm.html" class="">CRM</a></li>
+                <li><a href="<?= $base_url ?>accounting.html" class="">Accounting</a></li>
+                <li><a href="<?= $base_url ?>human-resources.html" class="">Human Resources</a></li>
+                <li><a href="<?= $base_url ?>business-users.html#UsrModules" class="last">All Modules</a></li>
+              </ul>
+            </li>
             <li><a href="#" class="firstLevel<?php if ($page_name == 'getting-started.tpl.php'):?> active<?php endif;?>">Getting Started</a>
               <ul>
                 <li><a href="<?= $base_url ?>developers.html" class="">Developers</a></li>
                 <li><a href="<?= $base_url ?>business-users.html" class="last">Business Users</a></li>
-              </ul>
-            </li>
-            <li><a href="#" class="firstLevel<?php if (basename($page_name) == 'news.tpl.php'):?> active<?php endif;?>">News</a>
-              <ul>
-                <li><a href="//blogs.apache.org/ofbiz/" target="external" class="last">Blog</a></li>
               </ul>
             </li>
             <li><a href="#" class="firstLevel<?php if (basename($page_name) == 'documentation.tpl.php'):?> active<?php endif;?>">Documentation</a>
