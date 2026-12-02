@@ -190,9 +190,15 @@ weight = 5
 
 [[main]]
 parent = "Community"
+name = "Cloud Marketplaces"
+url = "/cloud-marketplaces/"
+weight = 6
+
+[[main]]
+parent = "Community"
 name = "FAQ"
 url = "/faqs/"
-weight = 6
+weight = 7
 
 #Demos
 [[main]]
