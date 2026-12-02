@@ -1,5 +1,7 @@
 ---
 title: "Business Users"
+metaTitle: "Business Users: Modules, Demo and User Guides | Apache OFBiz"
+metaDescription: "See what each Apache OFBiz module does, from order management to manufacturing. Try the online demo and follow the step-by-step user guides."
 layout: "page"
 description: "Getting Started"
 sections:

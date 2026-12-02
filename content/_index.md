@@ -259,6 +259,7 @@ cta:
   title: "Download OFBiz"
   icon: "icon-download"
   label: "Download OFBiz"
+metaTitle: "Apache OFBiz | Open Source ERP, Warehouse and Manufacturing Software"
 ---
 <!-- Startseite: alle Inhalte liegen im Front Matter (datengetrieben);
      Layout-Chrome in layouts/index.html + partials (slider, home-hero,
