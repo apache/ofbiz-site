@@ -26,12 +26,13 @@
     <license rdf:resource="https://spdx.org/licenses/Apache-2.0" />
     <name>Apache OFBiz</name>
     <homepage rdf:resource="https://ofbiz.apache.org/" />
-    <shortdesc xml:lang="en">Apache OFBiz is an open source enterprise automation software project</shortdesc>
+    <shortdesc xml:lang="en">Apache OFBiz is open source ERP software for orders, inventory, warehouses, manufacturing and e-commerce</shortdesc>
     <description>
-      Apache OFBiz is an open source product for the automation of enterprise processes that includes framework components and business applications
-      for ERP (Enterprise Resource Planning), CRM (Customer Relationship Management), E-Business / E-Commerce, SCM (Supply Chain Management),
-      MRP (Manufacturing Resource Planning), MMS/EAM (Maintenance Management System/Enterprise Asset Management).
-      Apache OFBiz provides a foundation and starting point for reliable, secure and scalable enterprise solutions, see https://ofbiz.apache.org/ for more.
+      Apache OFBiz is free, open source ERP (Enterprise Resource Planning) software. It runs order management,
+      inventory, warehouse management, purchasing, manufacturing and MRP (Material Requirements Planning),
+      product catalogs, e-commerce, CRM, accounting and human resources in one system with one database.
+      It is also a Java framework that developers use to extend these applications or build their own
+      business applications. See https://ofbiz.apache.org/ for more.
     </description>
     <programming-language>Java</programming-language>
     <programming-language>Groovy</programming-language>
@@ -45,16 +46,20 @@
     <category rdf:resource="http://projects.apache.org/category/http" />
     <category rdf:resource="http://projects.apache.org/category/content" />
     <category rdf:resource="http://projects.apache.org/category/geospatial" />
-    <homepage rdf:resource="http://ofbiz.apache.org" />
-    <license rdf:resource="http://www.apache.org/licenses/" />
-    <asfext:pmc rdf:resource="http://ofbiz.apache.org/pmc/ofbiz.rdf" />
+    <asfext:pmc rdf:resource="https://ofbiz.apache.org/pmc/ofbiz.rdf" />
     <bug-database rdf:resource="https://issues.apache.org/jira/browse/OFBIZ" />
-    <mailing-list rdf:resource="http://ofbiz.apache.org/mailing-lists.html" />
-    <download-page rdf:resource="http://ofbiz.apache.org/download.html" />
+    <mailing-list rdf:resource="https://ofbiz.apache.org/mailing-lists.html" />
+    <download-page rdf:resource="https://ofbiz.apache.org/download.html" />
     <repository>
       <GitRepository>
-        <location rdf:resource="http://ofbiz.apache.org/source-repositories.html"/>
-        <browse rdf:resource="http://ofbiz.apache.org/source-repositories.html"/>
+        <location rdf:resource="https://gitbox.apache.org/repos/asf/ofbiz-framework.git"/>
+        <browse rdf:resource="https://github.com/apache/ofbiz-framework"/>
+      </GitRepository>
+    </repository>
+    <repository>
+      <GitRepository>
+        <location rdf:resource="https://gitbox.apache.org/repos/asf/ofbiz-plugins.git"/>
+        <browse rdf:resource="https://github.com/apache/ofbiz-plugins"/>
       </GitRepository>
     </repository>
     <maintainer>
@@ -80,8 +85,29 @@
     <release>
         <Version>
             <name>Apache OFBiz R24.09</name>
+            <created>2026-05-19</created>
+            <revision>24.09.06</revision>
+        </Version>
+    </release>
+    <release>
+        <Version>
+            <name>Apache OFBiz R24.09</name>
+            <created>2026-01-20</created>
+            <revision>24.09.05</revision>
+        </Version>
+    </release>
+    <release>
+        <Version>
+            <name>Apache OFBiz R24.09</name>
             <created>2025-12-02</created>
             <revision>24.09.04</revision>
+        </Version>
+    </release>
+    <release>
+        <Version>
+            <name>Apache OFBiz R24.09</name>
+            <created>2025-11-10</created>
+            <revision>24.09.03</revision>
         </Version>
     </release>
     <release>
