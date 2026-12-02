@@ -9,7 +9,7 @@
     resolve it to "/#" and navigate to the home page when clicked.
     Official: href="#" = stay on the current page, scroll to the top. */}}
 {{ $url := $entry.URL }}
-{{ if ne $url "#" }}{{ $url = $url | relLangURL }}{{ end }}
+{{ if ne $url "#" }}{{ $url = $url | relLangURL }}{{ end }}{{ with $entry.Params.fragment }}{{ $url = printf "%s#%s" $url . }}{{ end }}
 {{ $isActive := false }}
 {{ if and $page (not $entry.Parent) (ne $entry.URL "#") }}
   {{ if or (eq $url $page.RelPermalink) (and (eq $entry.URL "/downloads/") (hasPrefix $page.RelPermalink "/release-notes/")) }}
