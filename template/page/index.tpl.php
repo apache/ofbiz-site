@@ -1,5 +1,6 @@
 <?php //Variable declarations for region templates
-  $head_title = '<title>The Apache OFBiz&reg; Project</title>';
+  $head_title = '<title>Apache OFBiz | Open Source ERP, Warehouse and Manufacturing Software</title>';
+  $head_description = 'Apache OFBiz is free, open source ERP software. Manage orders, inventory, warehouses, manufacturing, CRM and online stores, and build on its Java framework.';
 ?>
 
 <!-- slider -->
