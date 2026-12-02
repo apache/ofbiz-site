@@ -95,42 +95,42 @@ name = "Business Users"
 url = "/business-users/"
 weight = 2
 
-#Blog
+#Resources
 [[main]]
-name = "Blog"
-url = "/posts/"
-weight = 4
-
-#Documentation
-[[main]]
-name = "Documentation"
+name = "Resources"
 url = "#"
 weight = 5
 hasChildren = true
 
 [[main]]
-parent = "Documentation"
-name = "User Documentation"
-url = "https://cwiki.apache.org/confluence/display/OFBENDUSER/OFBiz+End+User+Docs+Home"
+parent = "Resources"
+name = "Blog"
+url = "/posts/"
 weight = 1
 
 [[main]]
-parent = "Documentation"
-name = "Technical Documentation"
-url = "https://cwiki.apache.org/confluence/display/OFBIZ/Technical+Documentation"
+parent = "Resources"
+name = "User Documentation"
+url = "https://cwiki.apache.org/confluence/display/OFBENDUSER/OFBiz+End+User+Docs+Home"
 weight = 2
 
 [[main]]
-parent = "Documentation"
-name = "Wiki"
-url = "https://cwiki.apache.org/confluence/display/OFBIZ/Home"
+parent = "Resources"
+name = "Technical Documentation"
+url = "https://cwiki.apache.org/confluence/display/OFBIZ/Technical+Documentation"
 weight = 3
 
 [[main]]
-parent = "Documentation"
+parent = "Resources"
+name = "Wiki"
+url = "https://cwiki.apache.org/confluence/display/OFBIZ/Home"
+weight = 4
+
+[[main]]
+parent = "Resources"
 name = "API Reference"
 url = "#"
-weight = 4
+weight = 5
 hasChildren = true
 
 [[main]]
