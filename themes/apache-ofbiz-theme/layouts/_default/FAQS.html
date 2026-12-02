@@ -31,7 +31,7 @@
                 </div>
                 <div id="{{ .title }}" class="accordion-body collapse{{ if eq $i 0 }} show{{ end }}" data-bs-parent="#accordionFaq">
                   <div class="accordion-inner">
-                    <p>{{ .answer }}</p>
+                    <p>{{ .answer | markdownify }}</p>
                   </div>
                 </div>
               </div>
