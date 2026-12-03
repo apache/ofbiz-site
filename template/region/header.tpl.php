@@ -59,6 +59,7 @@
                 <li><a href="<?= $base_url ?>source-repositories.html">Source Repository</a></li>
                 <li><a href="<?= $base_url ?>download.html">Downloads</a></li>
                 <li><a href="https://s.apache.org/dsj2p" target="external" >Issue Tracker</a></li>
+                <li><a href="<?= $base_url ?>cloud-marketplaces.html">Cloud Marketplaces</a></li>
                 <li><a href="<?= $base_url ?>faqs.html" class="last">FAQ</a></li>
               </ul>
             </li>
