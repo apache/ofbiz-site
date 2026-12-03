@@ -32,7 +32,7 @@
                 <li><a href="<?= $base_url ?>business-users.html" class="last">Business Users</a></li>
               </ul>
             </li>
-            <li><a href="#" class="firstLevel<?php if (basename($page_name) == 'documentation.tpl.php'):?> active<?php endif;?>">Documentation</a>
+            <li><a href="#" class="firstLevel<?php if (basename($page_name) == 'documentation.tpl.php'):?> active<?php endif;?>">Resources</a>
               <ul>
                 <li><a href="//cwiki.apache.org/confluence/display/OFBENDUSER/OFBiz+End+User+Docs+Home" target="external" class="">User Documentation</a></li>
                 <li><a href="//cwiki.apache.org/confluence/display/OFBIZ/Technical+Documentation" target="external" class="">Technical Documentation</a></li>
