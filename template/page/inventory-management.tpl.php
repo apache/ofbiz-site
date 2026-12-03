@@ -118,7 +118,7 @@
                 <h3>Is there free inventory management software?</h3>
                 <p>Yes. Apache OFBiz is free and open source under the Apache License 2.0. You can use it, change it and run it at no cost.</p>
                 <h3>What is opening stock, and how do I enter it?</h3>
-                <p>Opening stock is the stock you already have on the day you start using a new system. In OFBiz you enter it by receiving the stock into a warehouse without a purchase order. Guide: <a href="<?= $wiki ?>406620299">How to Receive Inventory with No Purchase Order</a>.</p>
+                <p>Opening stock is the stock you already have on the day you start using a new system. In OFBiz you enter it by receiving the stock into a warehouse without a purchase order. Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=406620299">How to Receive Inventory with No Purchase Order</a>.</p>
                 <h3>Can it track stock in several warehouses?</h3>
                 <p>Yes. Each warehouse has its own stock and its own minimum stock for each product.</p>
                 <h3>Does it handle expiry dates?</h3>
