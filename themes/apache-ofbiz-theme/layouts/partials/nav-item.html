@@ -1,8 +1,13 @@
 {{/* Recursive menu item: renders a menu item including any
     number of levels of children (e.g., Resources > API Reference > Trunk/Stable/Next).
     Mirrors the official navigation structure (apache/ofbiz-site header.tpl.php).
-    Official convention: only top-level items with a direct URL receive
-    class="active" (Home, Demos, Download) — dropdown parents never do. */}}
+    Official convention: a top-level item with a direct URL (Home, Demos,
+    Download) is active on its own page. A top-level dropdown parent (Modules,
+    Getting Started, Community, Resources) is active on the pages under it,
+    unless a top-level item with a direct URL already matches the page (so
+    Downloads highlights Download, not Community). Links with a fragment
+    (All Modules -> /business-users/#UsrModules) do not count, so Business
+    Users highlights Getting Started only. */}}
 {{ $entry := .entry }}
 {{ $page := .page }}
 {{/* "#" (dropdown parent without a target) remains a fragment — relLangURL would
@@ -11,9 +16,39 @@
 {{ $url := $entry.URL }}
 {{ if ne $url "#" }}{{ $url = $url | relLangURL }}{{ end }}{{ with $entry.Params.fragment }}{{ $url = printf "%s#%s" $url . }}{{ end }}
 {{ $isActive := false }}
-{{ if and $page (not $entry.Parent) (ne $entry.URL "#") }}
-  {{ if or (eq $url $page.RelPermalink) (and (eq $entry.URL "/downloads/") (hasPrefix $page.RelPermalink "/release-notes/")) }}
-    {{ $isActive = true }}
+{{ if and $page (not $entry.Parent) }}
+  {{ if ne $entry.URL "#" }}
+    {{ if or (eq $url $page.RelPermalink) (and (eq $entry.URL "/downloads/") (hasPrefix $page.RelPermalink "/release-notes/")) }}
+      {{ $isActive = true }}
+    {{ end }}
+  {{ else }}
+    {{/* Dropdown parent: skip it when a direct top-level item owns the page. */}}
+    {{ $ownedByDirect := false }}
+    {{ range site.Menus.main }}
+      {{ if ne .URL "#" }}
+        {{ $direct := .URL | relLangURL }}
+        {{ if or (eq $direct $page.RelPermalink) (and (eq .URL "/downloads/") (hasPrefix $page.RelPermalink "/release-notes/")) }}
+          {{ $ownedByDirect = true }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    {{ if not $ownedByDirect }}
+      {{/* Children and grandchildren (Resources > API Reference > ...). Only
+           local links without a fragment count; a child section URL such as
+           /posts/ also covers the pages inside it. */}}
+      {{ $descendants := slice }}
+      {{ range $entry.Children }}
+        {{ $descendants = $descendants | append . }}
+        {{ range .Children }}{{ $descendants = $descendants | append . }}{{ end }}
+      {{ end }}
+      {{ range $descendants }}
+        {{ if and (hasPrefix .URL "/") (not .Params.fragment) }}
+          {{ if hasPrefix $page.RelPermalink (.URL | relLangURL) }}
+            {{ $isActive = true }}
+          {{ end }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
   {{ end }}
 {{ end }}
 <li>

@@ -30,6 +30,9 @@
               row > div WITHOUT an aside (to avoid an empty col-2 grid). */}}
           {{- if or .Params.sections (ne $wrapper "full") }}
           <aside class="col-2 PortfolioStickyMenu" id="sidebar">
+            {{- with .Params.sidebar_intro }}
+            {{ .text }}{{ with .link_url }}<br><a href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.sidebar_intro.link_title }}</a>{{ end }}
+            {{- end }}
             {{ with .Params.sections }}
             <ul  id="subnav" class="nav nav-stacked sidenav scrollspyNav">
               {{ range . }}
