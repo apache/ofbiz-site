@@ -26,7 +26,7 @@
                 <li><a href="<?= $base_url ?>business-users.html#UsrModules" class="last">All Modules</a></li>
               </ul>
             </li>
-            <li><a href="#" class="firstLevel<?php if ($page_name == 'getting-started.tpl.php'):?> active<?php endif;?>">Getting Started</a>
+            <li><a href="#" class="firstLevel<?php if (in_array(basename($page_name), ['developers.tpl.php', 'business-users.tpl.php'])):?> active<?php endif;?>">Getting Started</a>
               <ul>
                 <li><a href="<?= $base_url ?>developers.html" class="">Developers</a></li>
                 <li><a href="<?= $base_url ?>business-users.html" class="last">Business Users</a></li>
@@ -52,7 +52,7 @@
                 </li>
               </ul>
             </li>
-            <li><a href="#" class="firstLevel<?php if (basename($page_name) == 'community.tpl.php'):?> active<?php endif;?>">Community</a>
+            <li><a href="#" class="firstLevel<?php if (in_array(basename($page_name), ['getting-involved.tpl.php', 'mailing-lists.tpl.php', 'source-repositories.tpl.php', 'cloud-marketplaces.tpl.php', 'faqs.tpl.php'])):?> active<?php endif;?>">Community</a>
               <ul>
                 <li><a href="<?= $base_url ?>getting-involved.html">Getting Involved</a></li>
                 <li><a href="<?= $base_url ?>mailing-lists.html">Mailing Lists</a></li>
