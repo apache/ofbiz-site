@@ -4,6 +4,13 @@ trail_title: "Demos"
 layout: "page"
 description: "Community"
 
+# Text link, not the Montastic badge image: the site's Content-Security-Policy
+# blocks images from montastic.io.
+sidebar_intro:
+  text: "About our Demos"
+  link_title: "Demo status"
+  link_url: "https://qpkb254zxeu.montastic.io"
+
 sections:
   - title: "Release branch 24.09"
     url: "#OFDemoCurrent"
