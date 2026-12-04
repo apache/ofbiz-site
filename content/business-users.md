@@ -50,62 +50,29 @@ Please take a look at [**Online Demos**](/ofbiz-demos) page for details about ho
 <div class="tabbable tabs-left">
 
 <ul class="nav nav-tabs " id="modulesTabV">
-<li> <a class="active" href="#tabs-v-1" data-bs-toggle="tab"> Accounting </a> </li>
-<li> <a href="#tabs-v-3" data-bs-toggle="tab"> Manufacturing </a> </li>
-<li> <a href="#tabs-v-4" data-bs-toggle="tab"> Human Resources </a> </li>
-<li> <a href="#tabs-v-6" data-bs-toggle="tab"> Warehouse Management </a> </li>
+<li> <a class="active" href="#tabs-v-8" data-bs-toggle="tab"> Order Management </a> </li>
 <li> <a href="#tabs-v-5" data-bs-toggle="tab"> Inventory Management </a> </li>
+<li> <a href="#tabs-v-6" data-bs-toggle="tab"> Warehouse Management </a> </li>
+<li> <a href="#tabs-v-3" data-bs-toggle="tab"> Manufacturing </a> </li>
 <li> <a href="#tabs-v-7" data-bs-toggle="tab"> Catalog Management </a> </li>
-<li> <a href="#tabs-v-9" data-bs-toggle="tab"> CRM </a> </li>
-<li> <a href="#tabs-v-8" data-bs-toggle="tab"> Order Management </a> </li>
 <li> <a href="#tabs-v-10" data-bs-toggle="tab"> e-Commerce / e-Shop </a> </li>
+<li> <a href="#tabs-v-9" data-bs-toggle="tab"> CRM </a> </li>
+<li> <a href="#tabs-v-1" data-bs-toggle="tab"> Accounting </a> </li>
+<li> <a href="#tabs-v-4" data-bs-toggle="tab"> Human Resources </a> </li>
 </ul>
 
 <div class="tab-content">
 
-<div class="tab-pane active" id="tabs-v-1">
+<div class="tab-pane active" id="tabs-v-8">
 
 <ul class="iconsList">
-<li><i class="icon-pin"></i> Standard Double entry General Ledger </li>
-<li><i class="icon-pin"></i> Supports multiple organisations, account hierarchies and segmentation</li>
-<li><i class="icon-pin"></i> Accounts Receivable (AR), Accounts Payable (AP), Invoices, Payments, Statements and Aging </li>
-<li><i class="icon-pin"></i> Agreement contracts and Credit management</li>
-<li><i class="icon-pin"></i> Asset Management including Depreciation</li>
-<li><i class="icon-pin"></i> Budgeting Management</li>
-<li><i class="icon-pin"></i> Financial Reporting </li>
-<li><i class="icon-pin"></i> Fully integrated with Order Management, Inventory, Purchasing and Manufacturing out of the box</li>
+<li><i class="icon-pin"></i> Quotes, Order Entry and Order Management </li>
+<li><i class="icon-pin"></i> Prices, price rules, promotions and sales tax </li>
+<li><i class="icon-pin"></i> Invoices and payment capture </li>
+<li><i class="icon-pin"></i> Order changes and cancellations </li>
+<li><i class="icon-pin"></i> Recurring orders and subscriptions </li>
 </ul>
-<p><a href="/accounting/"><strong>Learn more about accounting in OFBiz</strong></a></p>
-
-</div>
-
-<div class="tab-pane" id="tabs-v-3">
-
-<ul class="iconsList">
-<li><i class="icon-pin"></i> Bill of Materials </li>
-<li><i class="icon-pin"></i> Jobshop, Manufacturing Routings and Tasks</li>
-<li><i class="icon-pin"></i> Production Planning and MRP </li>
-<li><i class="icon-pin"></i> Production and Job Costing</li>
-<li><i class="icon-pin"></i> Equipment Billing</li>
-<li><i class="icon-pin"></i> Raw Material Procurement</li>
-<li><i class="icon-pin"></i> Manufacturing Reporting</li>
-</ul>
-<p><a href="/manufacturing/"><strong>Learn more about manufacturing in OFBiz</strong></a></p>
-
-</div>
-
-<div class="tab-pane" id="tabs-v-4">
-
-<ul class="iconsList">
-<li><i class="icon-pin"></i> Company and Department Structure </li>
-<li><i class="icon-pin"></i> Manage Job Positions, Skills and Performance Reviews</li>
-<li><i class="icon-pin"></i> Manage Recruitment Process,  Applications, Interviews </li>
-<li><i class="icon-pin"></i> Salaries and Payments</li>
-<li><i class="icon-pin"></i> Employment Contracts</li>
-<li><i class="icon-pin"></i> Employee Expenses</li>
-<li><i class="icon-pin"></i> Training</li>
-</ul>
-<p><a href="/human-resources/"><strong>Learn more about human resources in OFBiz</strong></a></p>
+<p><a href="/order-management/"><strong>Learn more about order management in OFBiz</strong></a></p>
 
 </div>
 
@@ -141,6 +108,21 @@ Please take a look at [**Online Demos**](/ofbiz-demos) page for details about ho
 
 </div>
 
+<div class="tab-pane" id="tabs-v-3">
+
+<ul class="iconsList">
+<li><i class="icon-pin"></i> Bill of Materials </li>
+<li><i class="icon-pin"></i> Jobshop, Manufacturing Routings and Tasks</li>
+<li><i class="icon-pin"></i> Production Planning and MRP </li>
+<li><i class="icon-pin"></i> Production and Job Costing</li>
+<li><i class="icon-pin"></i> Equipment Billing</li>
+<li><i class="icon-pin"></i> Raw Material Procurement</li>
+<li><i class="icon-pin"></i> Manufacturing Reporting</li>
+</ul>
+<p><a href="/manufacturing/"><strong>Learn more about manufacturing in OFBiz</strong></a></p>
+
+</div>
+
 <div class="tab-pane" id="tabs-v-7">
 
 <ul class="iconsList">
@@ -153,6 +135,22 @@ Please take a look at [**Online Demos**](/ofbiz-demos) page for details about ho
 <li><i class="icon-pin"></i> Keyword search with a thesaurus</li>
 </ul>
 <p><a href="/catalog-management/"><strong>Learn more about product catalog management in OFBiz</strong></a></p>
+
+</div>
+
+<div class="tab-pane" id="tabs-v-10">
+
+<ul class="iconsList">
+<li><i class="icon-pin"></i> Unlimited stores, catalogs, categories and products </li>
+<li><i class="icon-pin"></i> Cross-sell and upsell products</li>
+<li><i class="icon-pin"></i> Supports physical, digital, downloadable, variant and configurable products </li>
+<li><i class="icon-pin"></i> Gift Certificates and Gift Cards</li>
+<li><i class="icon-pin"></i> Pricing rules and Discounts</li>
+<li><i class="icon-pin"></i> Online store promotion engine</li>
+<li><i class="icon-pin"></i> Product searching </li>
+<li><i class="icon-pin"></i> Customer portal </li>
+</ul>
+<p><a href="/ecommerce/"><strong>Learn more about the online store in OFBiz</strong></a></p>
 
 </div>
 
@@ -170,32 +168,34 @@ Please take a look at [**Online Demos**](/ofbiz-demos) page for details about ho
 
 </div>
 
-<div class="tab-pane" id="tabs-v-8">
+<div class="tab-pane" id="tabs-v-1">
 
 <ul class="iconsList">
-<li><i class="icon-pin"></i> Quotes, Order Entry and Order Management </li>
-<li><i class="icon-pin"></i> Prices, price rules, promotions and sales tax </li>
-<li><i class="icon-pin"></i> Invoices and payment capture </li>
-<li><i class="icon-pin"></i> Order changes and cancellations </li>
-<li><i class="icon-pin"></i> Recurring orders and subscriptions </li>
+<li><i class="icon-pin"></i> Standard Double entry General Ledger </li>
+<li><i class="icon-pin"></i> Supports multiple organisations, account hierarchies and segmentation</li>
+<li><i class="icon-pin"></i> Accounts Receivable (AR), Accounts Payable (AP), Invoices, Payments, Statements and Aging </li>
+<li><i class="icon-pin"></i> Agreement contracts and Credit management</li>
+<li><i class="icon-pin"></i> Asset Management including Depreciation</li>
+<li><i class="icon-pin"></i> Budgeting Management</li>
+<li><i class="icon-pin"></i> Financial Reporting </li>
+<li><i class="icon-pin"></i> Fully integrated with Order Management, Inventory, Purchasing and Manufacturing out of the box</li>
 </ul>
-<p><a href="/order-management/"><strong>Learn more about order management in OFBiz</strong></a></p>
+<p><a href="/accounting/"><strong>Learn more about accounting in OFBiz</strong></a></p>
 
 </div>
 
-<div class="tab-pane" id="tabs-v-10">
+<div class="tab-pane" id="tabs-v-4">
 
 <ul class="iconsList">
-<li><i class="icon-pin"></i> Unlimited stores, catalogs, categories and products </li>
-<li><i class="icon-pin"></i> Cross-sell and upsell products</li>
-<li><i class="icon-pin"></i> Supports physical, digital, downloadable, variant and configurable products </li>
-<li><i class="icon-pin"></i> Gift Certificates and Gift Cards</li>
-<li><i class="icon-pin"></i> Pricing rules and Discounts</li>
-<li><i class="icon-pin"></i> Online store promotion engine</li>
-<li><i class="icon-pin"></i> Product searching </li>
-<li><i class="icon-pin"></i> Customer portal </li>
+<li><i class="icon-pin"></i> Company and Department Structure </li>
+<li><i class="icon-pin"></i> Manage Job Positions, Skills and Performance Reviews</li>
+<li><i class="icon-pin"></i> Manage Recruitment Process,  Applications, Interviews </li>
+<li><i class="icon-pin"></i> Salaries and Payments</li>
+<li><i class="icon-pin"></i> Employment Contracts</li>
+<li><i class="icon-pin"></i> Employee Expenses</li>
+<li><i class="icon-pin"></i> Training</li>
 </ul>
-<p><a href="/ecommerce/"><strong>Learn more about the online store in OFBiz</strong></a></p>
+<p><a href="/human-resources/"><strong>Learn more about human resources in OFBiz</strong></a></p>
 
 </div>
 
