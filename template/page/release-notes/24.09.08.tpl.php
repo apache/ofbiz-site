@@ -78,6 +78,7 @@
 <li>Implemented: Remove Janrain matches from SpotBugs exclude.xml in <a href="https://github.com/apache/ofbiz-framework/pull/2383">#2383</a></li>
 <li>Fixed: ModelApiReader resolved omitted auth/publish attributes to false, opposite of rest-api.xsd's declared default in <a href="https://github.com/apache/ofbiz-plugins/pull/408">#408</a></li>
 <li>Implemented: Remove Janrain integration in <a href="https://github.com/apache/ofbiz-plugins/pull/454">#454</a></li>
+<li>Fixed: Encode the sort links of list forms and check every URL parameter in ControlFilter in <a href="https://github.com/apache/ofbiz-framework/pull/2368">#2368</a></li>
 </ul>
 <h2>Security hardening</h2>
 <ul>
@@ -248,7 +249,6 @@
 <li>Fixed: PDF files with a ZUGFeRD invoice are always rejected on upload in <a href="https://github.com/apache/ofbiz-framework/pull/2350">#2350</a></li>
 <li>Fixed: Encode the source URL of menu, tree and form images in <a href="https://github.com/apache/ofbiz-framework/pull/2366">#2366</a></li>
 <li>Fixed: CodeQL workflow fails while printing debug logs in <a href="https://github.com/apache/ofbiz-framework/pull/2370">#2370</a></li>
-<li>Fixed: Encode the sort links of list forms and check every URL parameter in ControlFilter in <a href="https://github.com/apache/ofbiz-framework/pull/2368">#2368</a></li>
 <li>Fixed: init-gradle-wrapper installs a wrapper jar that does not match the published checksum (OFBIZ-13699) in <a href="https://github.com/apache/ofbiz-framework/pull/2375">#2375</a></li>
 <li>Fixed: Check ownership of the order, payment method and shipping address used by shopping lists (OFBIZ-13701) in <a href="https://github.com/apache/ofbiz-framework/pull/2385">#2385</a></li>
 <li>Fixed: Shopping list permission services check the wrong permission action (OFBIZ-13702) in <a href="https://github.com/apache/ofbiz-framework/pull/2389">#2389</a></li>
