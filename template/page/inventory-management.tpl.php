@@ -1,6 +1,7 @@
 <?php //Variable declarations for region templates
   $head_title = '<title>Open Source Inventory Management Software | Apache OFBiz</title>';
   $head_description = 'Apache OFBiz is free, open source inventory management software. See stock on hand and available, reorder in time, and track lots and expiry dates.';
+  $wiki = 'https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=';
 ?>
 
   <!-- page content -->
@@ -50,43 +51,43 @@
                 <div class="divider"><span></span></div>
                 <h3>Stock on hand and stock available</h3>
                 <p>OFBiz keeps two numbers for every stock item: quantity on hand, the units on the shelf, and available to promise, the units no order has reserved yet. So you always see what you can still sell.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436238">Reserve Stock for Orders in Apache OFBiz</a></p>
+                Guide: <a href="<?= $wiki ?>467436238">Reserve Stock for Orders in Apache OFBiz</a></p>
                 <h3>Opening stock</h3>
                 <p>Enter the stock you already have when you start using OFBiz, with its location and cost.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436401">Enter Opening Stock in Apache OFBiz</a></p>
+                Guide: <a href="<?= $wiki ?>467436401">Enter Opening Stock in Apache OFBiz</a></p>
                 <h3>Stock in several warehouses</h3>
                 <p>Keep stock in as many warehouses as you need. Each order line shows the stock in its own warehouse and in all warehouses.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436219">Set Up Warehouses and Locations in Apache OFBiz</a></p>
+                Guide: <a href="<?= $wiki ?>467436219">Set Up Warehouses and Locations in Apache OFBiz</a></p>
                 <h3>Stock reserved for orders</h3>
                 <p>A sales order reserves stock as soon as it is created. If stock runs short, OFBiz can take the order and mark the rest as backordered.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436238">Reserve Stock for Orders in Apache OFBiz</a></p>
+                Guide: <a href="<?= $wiki ?>467436238">Reserve Stock for Orders in Apache OFBiz</a></p>
                 <h3>Backorders</h3>
                 <p>Take orders for more than you have in stock. When new stock arrives, OFBiz gives it to the waiting orders.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436435">Backorders in Apache OFBiz: Selling When Stock Runs Out</a></p>
+                Guide: <a href="<?= $wiki ?>467436435">Backorders in Apache OFBiz: Selling When Stock Runs Out</a></p>
                 <h3>Minimum stock and reorder</h3>
                 <p>Set a minimum stock and a reorder quantity for each product in each warehouse. When stock drops below the minimum, OFBiz creates a request to buy more, which you approve and turn into a purchase order.
-                Guides: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436233">Set Minimum Stock and Reorder Quantities in Apache OFBiz</a>, <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=373886031">Creating Purchase Orders from MRP Recommendations in Apache OFBiz</a>, <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436465">Purchase Requisitions in Apache OFBiz: From Request to Purchase Order</a></p>
+                Guides: <a href="<?= $wiki ?>467436233">Set Minimum Stock and Reorder Quantities in Apache OFBiz</a>, <a href="<?= $wiki ?>373886031">Creating Purchase Orders from MRP Recommendations in Apache OFBiz</a>, <a href="<?= $wiki ?>467436465">Purchase Requisitions in Apache OFBiz: From Request to Purchase Order</a></p>
                 <h3>Lots, serial numbers and expiry dates</h3>
                 <p>Give each batch a lot number and an expiry date, or track single units by serial number. OFBiz can reserve the stock that expires first, and show where each lot went.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436235">Track Lots, Serial Numbers and Expiry Dates in Apache OFBiz</a></p>
+                Guide: <a href="<?= $wiki ?>467436235">Track Lots, Serial Numbers and Expiry Dates in Apache OFBiz</a></p>
                 <h3>Stock counts and adjustments</h3>
                 <p>Record the difference between the system and the shelf, with a reason such as Damaged or Lost. OFBiz updates the quantity and the stock value in the books.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436231">Count Stock and Adjust Quantities in Apache OFBiz</a></p>
+                Guide: <a href="<?= $wiki ?>467436231">Count Stock and Adjust Quantities in Apache OFBiz</a></p>
                 <h3>Stock reports and stock value</h3>
                 <p>See each product's stock on hand, stock available and minimum stock in one list. See the average cost and total value of your stock, and the history of every change.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436293">Read Stock Reports: On Hand, Value and History in Apache OFBiz</a></p>
+                Guide: <a href="<?= $wiki ?>467436293">Read Stock Reports: On Hand, Value and History in Apache OFBiz</a></p>
                 <h3>Move stock between warehouses</h3>
                 <p>Send stock from one warehouse to another when one runs low. Each transfer has a status, such as En-Route or Complete.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436229">Move Stock Between Warehouses in Apache OFBiz</a></p>
+                Guide: <a href="<?= $wiki ?>467436229">Move Stock Between Warehouses in Apache OFBiz</a></p>
                 <h3>Dropship from suppliers</h3>
                 <p>Sell products you do not keep in stock. When you save the sales order, OFBiz creates a purchase order, and the supplier ships straight to your customer.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436306">Ship Directly from the Supplier to the Customer (Dropship) in Apache OFBiz</a></p>
+                Guide: <a href="<?= $wiki ?>467436306">Ship Directly from the Supplier to the Customer (Dropship) in Apache OFBiz</a></p>
                 <h3>Kits</h3>
                 <p>Sell several products as one kit. A kit is picked from its parts, or built ahead into stock.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436446">Kitting in Apache OFBiz: Selling Several Products as One Kit</a></p>
+                Guide: <a href="<?= $wiki ?>467436446">Kitting in Apache OFBiz: Selling Several Products as One Kit</a></p>
                 <h3>Inventory control basics</h3>
                 <p>Learn the main parts of inventory control, and where OFBiz handles each one.
-                Guide: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436404">What Is Inventory Control? How Apache OFBiz Helps</a></p>
+                Guide: <a href="<?= $wiki ?>467436404">What Is Inventory Control? How Apache OFBiz Helps</a></p>
                 <p><img src="<?= $base_url ?>images/modules/inventory-1-stock-by-product.png" alt="Stock on hand, available and minimum stock for each product" style="max-width: 100%;"/><br/>Stock on hand, available and minimum stock for each product.</p>
                 <p><img src="<?= $base_url ?>images/modules/inventory-2-minimum-stock.png" alt="Minimum stock and reorder quantity for a product in each warehouse" style="max-width: 100%;"/><br/>Minimum stock and reorder quantity for a product in each warehouse.</p>
                 <p><img src="<?= $base_url ?>images/modules/inventory-3-lot-search.png" alt="Finding stock by lot number" style="max-width: 100%;"/><br/>Finding stock by lot number.</p>
@@ -107,7 +108,7 @@
                 <ul class="iconsList">
                   <li><i class="icon-pin"></i> Open the <a href="<?= $base_url ?>ofbiz-demos.html">public demo</a> and go to the Facility application.</li>
                   <li><i class="icon-pin"></i> <a href="<?= $base_url ?>download.html">Download Apache OFBiz</a> and run it on your own computer.</li>
-                  <li><i class="icon-pin"></i> Read all the inventory guides on the wiki: <a href="https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=467436385">Apache OFBiz for Inventory and Warehouse Management</a>.</li>
+                  <li><i class="icon-pin"></i> Read all the inventory guides on the wiki: <a href="<?= $wiki ?>467436385">Apache OFBiz for Inventory and Warehouse Management</a>.</li>
                 </ul>
               </div>
             </section>
