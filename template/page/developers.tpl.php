@@ -21,6 +21,7 @@
               <li> <a href="#DevPreq"> Pre-Requisites </a> </li>
               <li> <a href="#DevDownld"> Download </a> </li>
               <li> <a href="#DevGradle"> Initialize Gradle Wrapper </a> </li>
+              <li> <a href="#DevApps"> Load Applications </a> </li>
               <li> <a href="#DevBldRun"> Build and Run </a> </li>
         <li> <a href="#DevRepo"> Browse Repository </a> </li>
          <li> <a href="#DevTutorial"> Tutorial </a> </li>
@@ -34,7 +35,8 @@
                 <h2>Pre-Requisites</h2>
                 <div class="divider"><span></span></div>
      <ul class="iconsList">
-      <li><i class="icon-pin"></i> For the ofbiz-framework trunk, ofbiz-plugins trunk, and release24.09 the minimum requirement you need installed is Java 17 JDK (the full JDK, not just the JRE). Make sure to set the <code>$JAVA_HOME</code> environment variable.</li>
+      <li><i class="icon-pin"></i> For the ofbiz-framework trunk, ofbiz-applications trunk, and ofbiz-plugins trunk (and release26.11), the minimum requirement is Java 25 JDK (the full JDK, not just the JRE). Make sure to set the <code>$JAVA_HOME</code> environment variable.</li>
+      <li><i class="icon-pin"></i> For release24.09, the minimum requirement is Java 17 JDK (the full JDK, not just the JRE). Make sure to set the <code>$JAVA_HOME</code> environment variable.</li>
       <li><i class="icon-pin"></i> Apache OFBiz can be downloaded and run on both Unix based and Windows based systems.</li>
       <li><i class="icon-pin"></i> On Windows, a PowerShell version &gt;= 7.1.3 is required (needed by the Gradle wrapper initialization script).</li>
       <li><i class="icon-pin"></i> On Windows, do not install OFBiz in a directory whose path contains spaces.</li>
@@ -53,9 +55,10 @@
     <p>Checkout the source code from the repository</p>
     <p>Anyone can checkout or <a href="#DevRepo">browse the source code</a> in the OFBiz GitHub repositories.</p>
     <p>To checkout the source code, simply use the following commands (if you are using a GUI client, configure it appropriately).</p>
-    <p>We have split OFBiz into ofbiz-framework and ofbiz-plugins, so if you want to use the ofbiz-plugins you need to checkout both trunks.</p>
+    <p>OFBiz trunk is split across three repositories: ofbiz-framework (the core), ofbiz-applications (the business applications), and ofbiz-plugins (optional community components). The business applications are required; plugins are optional.</p>
 <ul class="iconsList">
   <li><i class="icon-pin"></i> <strong>ofbiz-framework trunk</strong> : <code>$ git clone https://github.com/apache/ofbiz-framework.git ofbiz-framework </code></li>
+  <li><i class="icon-pin"></i> <strong>ofbiz-applications trunk</strong> : <code>$ git clone https://github.com/apache/ofbiz-applications.git applications </code></li>
   <li><i class="icon-pin"></i> <strong>ofbiz-plugins trunk</strong> : <code>$ git clone https://github.com/apache/ofbiz-plugins.git plugins </code></li>
   <li><i class="icon-pin"></i> <strong>branch release24.09 (stable)</strong>: <code>$ git clone https://github.com/apache/ofbiz-framework.git ofbiz-framework</code></li>
   <li>If you don't want to use the HEAD version (Git default, with last bug fixes), you can update the tags before.
@@ -84,19 +87,32 @@
                 <p><strong>NOTE:</strong> On Windows, if you encounter an error such as "Powershell is not recognized as an internal or external command, operable program or batch file", follow the advice at <a href="https://s.apache.org/vdcv8" target="external">https://s.apache.org/vdcv8</a>. If you run into problems, check the execution policy of PowerShell (see <a href="https://s.apache.org/urnju" target="external">https://s.apache.org/urnju</a>). By setting the execution policy to "unrestricted", you will be prompted to run the script once you run the <code>init-gradle-wrapper</code> command.</p>
               </div>
             </section>
+      <section  id="DevApps" class="slice row clearfix">
+              <div class="span10">
+                <h2>Load All Applications</h2>
+                <div class="divider"><span></span></div>
+                <p>On trunk, the OFBiz business applications live in a separate <a href="https://github.com/apache/ofbiz-applications" target="external">ofbiz-applications</a> repository and must be loaded before building or running OFBiz.</p>
+                <p>If you have not already cloned ofbiz-applications manually (see the Download section above), run the following script from the OFBiz top-level directory to clone and set it up automatically.</p>
+                <p>Run the following command for Unix-like OS</p>
+                <code>./pullAllApplicationsSource.sh</code><p></p>
+                <p>Run the following command for MS Windows</p>
+                <code>pullAllApplicationsSource</code>
+                <p></p>
+              </div>
+            </section>
       <section  id="DevBldRun" class="slice row clearfix">
               <div class="span10">
                 <h2>Build and Run</h2>
                 <div class="divider"><span></span></div>
-                <p>Once you have downloaded the source code and (for trunk) initialized the Gradle wrapper, it will need to be built.</p>
-    <h3>Building the Trunk or Release 24.09</h3>
-    <p>To build the trunk or the release24.09 branch, navigate to the framework-trunk directory and;</p>
+                <p>Once you have downloaded the source code, loaded the applications (for trunk), and initialized the Gradle wrapper, it will need to be built.</p>
+    <h3>Building the Trunk</h3>
+    <p>To build the trunk, navigate to the framework-trunk directory and;</p>
     <p>Run the following command for Unix-like OS</p>
     <code>./gradlew cleanAll loadAll</code><p></p>
     <p>Run the following command for MS Windows</p>
     <code>gradlew cleanAll loadAll</code>
     <p></p>
-    <h3>Starting and Running the ofbiz-framework trunk or Release 24.09</h3>
+    <h3>Starting and Running the ofbiz-framework trunk</h3>
     <p>To start OFBiz running locally, navigate to the trunk directory and;</p>
     <p>Run the following command for Unix-like OS</p>
     <code>./gradlew ofbiz</code><p></p>
@@ -130,14 +146,16 @@
                 <p>You can browse the repository using any of the following links.</p>
                 <ul class="iconsList">
                    <li><i class="icon-pin"></i> <a href="https://gitbox.apache.org/repos/asf/ofbiz-framework.git" target="external"><strong>ofbiz-framework on GitHub</strong></a></li>
+        <li><i class="icon-pin"></i> <a href="https://gitbox.apache.org/repos/asf/ofbiz-applications.git" target="external"><strong>ofbiz-applications on GitHub</strong></a></li>
         <li><i class="icon-pin"></i> <a href="https://gitbox.apache.org/repos/asf/ofbiz-plugins.git" target="external"><strong>ofbiz-plugins on GitHub</strong></a></li>
         <li><i class="icon-pin"></i> <a href="https://gitbox.apache.org/repos/asf/ofbiz-site.git" target="external"><strong>ofbiz-site on GitHub</strong></a></li>
         <li><i class="icon-pin"></i> <a href="https://gitbox.apache.org/repos/asf/ofbiz-tools.git" target="external"><strong>ofbiz-tools on GitHub</strong></a></li>
     </ul>
     <p></p>
-    <p>Our ofbiz-framework trunk and ofbiz-plugins trunk are also available on GitHub at the links below:</p>
+    <p>Our ofbiz-framework trunk, ofbiz-applications trunk, and ofbiz-plugins trunk are also available on GitHub at the links below:</p>
     <ul class="iconsList">
         <li><i class="icon-pin"></i> <a href="https://github.com/apache/ofbiz-framework" target="external"><strong>ofbiz-framework trunk on Github</strong></a></li>
+        <li><i class="icon-pin"></i> <a href="https://github.com/apache/ofbiz-applications" target="external"><strong>ofbiz-applications trunk on Github</strong></a></li>
        <li><i class="icon-pin"></i> <a href="https://github.com/apache/ofbiz-plugins" target="external"><strong>ofbiz-plugins trunk on Github</strong></a></li>
     </ul>
             </div>

@@ -58,6 +58,12 @@
     </repository>
     <repository>
       <GitRepository>
+        <location rdf:resource="https://gitbox.apache.org/repos/asf/ofbiz-applications.git"/>
+        <browse rdf:resource="https://github.com/apache/ofbiz-applications"/>
+      </GitRepository>
+    </repository>
+    <repository>
+      <GitRepository>
         <location rdf:resource="https://gitbox.apache.org/repos/asf/ofbiz-plugins.git"/>
         <browse rdf:resource="https://github.com/apache/ofbiz-plugins"/>
       </GitRepository>
