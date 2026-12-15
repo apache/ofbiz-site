@@ -133,7 +133,7 @@
             <table class="table table-bordered">
               <thead><tr><th>What you offer</th><th>Name you may use</th><th>Example</th></tr></thead>
               <tbody>
-                <tr><td>The official OFBiz container image, unchanged</td><td>Apache OFBiz</td><td>Apache OFBiz 24.09.09</td></tr>
+                <tr><td>An OFBiz container image, unchanged</td><td>Apache OFBiz</td><td>Apache OFBiz 24.09.09</td></tr>
                 <tr><td>Your own product built on OFBiz</td><td>Your own name, plus "Powered by Apache OFBiz"</td><td>"Acme Retail Suite, Powered by Apache OFBiz"</td></tr>
                 <tr><td>Services</td><td>Your own name, plus "for Apache OFBiz"</td><td>"Setup and support services for Apache OFBiz"</td></tr>
               </tbody>
@@ -147,19 +147,9 @@
               <li><i class="icon-pin"></i> A changed version of OFBiz needs your own product name. The name "Apache OFBiz" is for unchanged releases only. See the <a href="https://www.apache.org/foundation/marks/downstream.html">Downstream Distribution Branding Policy</a>.</li>
             </ul>
 
-            <h2>The official container images</h2>
+            <h2>The OFBiz container images</h2>
             <div class="divider"><span></span></div>
-            <p>A container image is a ready-to-run package of OFBiz. The project publishes one for each release at <code>ghcr.io/apache/ofbiz</code>.</p>
-            <ul class="iconsList">
-              <li><i class="icon-pin"></i> <code>24.09.09</code> is the plain release.</li>
-              <li><i class="icon-pin"></i> <code>24.09.09-plugins</code> includes the official plugins.</li>
-              <li><i class="icon-pin"></i> <code>24.09.09-preloaddemo</code> includes demo data. Use it for demos only.</li>
-            </ul>
-            <p>Before you list an image, check two things:</p>
-            <ul class="iconsList">
-              <li><i class="icon-pin"></i> Set the admin password at launch with <code>OFBIZ_ADMIN_PASSWORD</code>. If it is not set, the image uses the default password "ofbiz".</li>
-              <li><i class="icon-pin"></i> Do not list the demo data image for real use. Its demo users have known passwords.</li>
-            </ul>
+            <p>Contents in this section will be published soon.</p>
 
             <h2>Cloud marketplaces</h2>
             <div class="divider"><span></span></div>
@@ -200,7 +190,7 @@
             <h3>4. Upload the image</h3>
             <ul class="iconsList">
               <li><i class="icon-pin"></i> AWS creates image repositories for your product. You must deliver the image from those repositories.</li>
-              <li><i class="icon-pin"></i> Pull the official OFBiz image. Push it to your AWS repository with the AWS command line tool and Docker.</li>
+              <li><i class="icon-pin"></i> Pull an OFBiz image. Push it to your AWS repository with the AWS command line tool and Docker.</li>
               <li><i class="icon-pin"></i> Add it as the first version, with a template that starts it on Amazon ECS or Amazon EKS.</li>
               <li><i class="icon-pin"></i> The template must ask the buyer for the admin password.</li>
             </ul>
@@ -219,7 +209,7 @@
             <ul class="iconsList">
               <li><i class="icon-pin"></i> AWS scans the image. It must have no known security problems and no software past its end of life.</li>
               <li><i class="icon-pin"></i> It must not contain fixed passwords. This is why the admin password is set at launch.</li>
-              <li><i class="icon-pin"></i> AWS prefers images that do not run as the root user. The official OFBiz image already runs as the user <code>ofbiz</code>.</li>
+              <li><i class="icon-pin"></i> AWS prefers images that do not run as the root user. The OFBiz image already runs as the user <code>ofbiz</code>.</li>
               <li><i class="icon-pin"></i> See <a href="https://docs.aws.amazon.com/marketplace/latest/userguide/container-product-policies.html">Container product requirements</a>.</li>
             </ul>
 
